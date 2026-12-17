@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Login</title>
+</head>
+<body>
+
+    <h2>Student Login Portal</h2>
+
+    <form action="LoginServlet" method="post">
+
+        Student ID:
+        <input type="text" name="id" required><br><br>
+
+        Student Name:
+        <input type="text" name="name" required><br><br>
+
+        Course:
+        <select name="course">
+            <option value="Java">Java</option>
+            <option value="Python">Python</option>
+            <option value="Full Stack">Full Stack</option>
+            <option value="Data Science">Data Science</option>
+        </select>
+
+        <br><br>
+
+        <input type="submit" value="Login">
+
+    </form>
+
+</body>
+</html>
